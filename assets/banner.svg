@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1e"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Dynamic Animated Background Elements -->
+  <circle cx="200" cy="150" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;260;200" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1000" cy="150" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="1000;940;1000" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;0.95;0.6" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Animated Scan Line -->
+  <line x1="0" y1="0" x2="1200" y2="0" stroke="url(#accentGrad)" stroke-width="2" opacity="0.35">
+    <animate attributeName="y1" values="0;300;0" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="y2" values="0;300;0" dur="7s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Animated Shield / Radar Pulse on Right -->
+  <g transform="translate(1040, 150)" opacity="0.35">
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#38bdf8" stroke-width="1.5">
+      <animate attributeName="r" values="35;85" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#818cf8" stroke-width="1.5">
+      <animate attributeName="r" values="35;85" dur="3.5s" begin="1.75s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0" dur="3.5s" begin="1.75s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M0,-32 L26,-20 L26,6 C26,22 14,34 0,40 C-14,34 -26,22 -26,6 L-26,-20 Z" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  </g>
+
+  <!-- Foreground Layer: Title & Subtitle (Always on top) -->
+  <g>
+    <rect x="60" y="68" width="6" height="164" rx="3" fill="url(#accentGrad)"/>
+    <text x="88" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Endpoint Security &amp; Protection
+    </text>
+    <text x="88" y="176" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#94a3b8">
+      Curated EDR, XDR, eBPF Runtime Security, osquery &amp; Malware Scanning Ecosystem
+    </text>
+    <text x="88" y="216" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#38bdf8" letter-spacing="1.2">
+      SAAS PLATFORMS  •  OPEN-SOURCE PROJECTS  •  SECOPS &amp; BLUE TEAM
+    </text>
+  </g>
+</svg>

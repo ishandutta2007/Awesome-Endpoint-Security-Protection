@@ -1,47 +1,45 @@
-# Awesome-Endpoint-Security-Protection
-# Awesome-Endpoint-Security-Protection
+<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Endpoint Security & Protection — Curated EDR, XDR, eBPF & Open-Source Security Ecosystem" width="100%" />
+</p>
 
-## Top Endpoint Security & Protection Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
+  <img src="https://img.shields.io/badge/Focus-EDR%20%7C%20XDR%20%7C%20eBPF%20%7C%20osquery-0ea5e9?style=flat-square" alt="Endpoint Security Focus" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🛡️ Awesome Endpoint Security & Protection
 
+> **Curated List of SaaS/Commercial Endpoint Security Platforms & Open-Source EDR, XDR, eBPF, and Malware Scanning Projects**  
+> *Focused on Endpoint Detection & Response (EDR), Extended Detection & Response (XDR), SIEM Agents, eBPF Kernel Runtime Security, OS Telemetry & Posture Auditing, Ransomware Protection, and Device Fleet Management.*  
+> **Last updated: December 2026**
 
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+This repository tracks notable **SaaS/commercial platforms** and **open-source GitHub projects** for **Endpoint Security & Protection**. These tools monitor laptops, servers, containers, and mobile fleets for malware, ransomware, privilege escalation, suspicious process executions, and compliance drift—combining behavioral Endpoint Detection and Response (EDR), eBPF kernel telemetry, SQL-based OS posture inspection (`osquery`), automated host isolation, and vulnerability assessment.
 
-*Focused on Endpoint Detection & Response (EDR), XDR & SIEM Agents, eBPF Kernel Runtime Security, OS Telemetry & Posture Auditing, Malware Scanning & Device Fleet Management*  
+**Keywords:** `endpoint-security` · `edr` · `xdr` · `ebpf` · `osquery` · `ransomware-protection` · `threat-hunting` · `dfir` · `secops` · `blue-team`
 
-**Last updated: December 2026**
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Endpoint Security & Protection**. These tools monitor laptops, servers, containers, and mobile fleets for malware, ransomware, privilege escalation, suspicious process executions, and compliance drift—combining behavioral Endpoint Detection and Response (EDR), eBPF kernel telemetry, SQL-based OS posture inspection (osquery), automated host isolation, and vulnerability assessment.
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+The global **Endpoint Security & Protection** market is estimated at **$17.7 billion to $23.3 billion** (2025–2026) and is projected to expand to **$28B–$39B+** over the next several years at an 8%–11% CAGR, driven by AI-assisted ransomware, remote/hybrid device fleets, and zero-trust compliance mandates. The market is **moderately concentrated at the enterprise top end**—where hyperscale leaders like Microsoft, CrowdStrike, and SentinelOne capture the majority of large-enterprise spend—while remaining **competitively fragmented** across SMB-focused MDR, Apple/mobile MDM security (Jamf, Kandji), and specialized device-trust niches.
 
-**Examples** include Deel Endpoint Protection, CrowdStrike Falcon, SentinelOne, Jamf Protect, Kandji EDR, Huntress, Sophos Intercept X, Bitdefender GravityZone, Microsoft Defender for Endpoint, and Kolide (the category leaders). 
+---
 
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, full-stack open-source XDR/SIEM and EDR engines (Wazuh, Velociraptor, Elastic Defend), SQL endpoint visibility and device posture agents (osquery, FleetDM), eBPF runtime security monitors (Falco, Tetragon, Tracee), and open-source antivirus/YARA malware scanners (ClamAV, YARA) — ideal for SecOps engineers, threat hunters, IT administrators, and blue-team defenders.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -56,134 +54,60 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Kandji EDR & Device Harmony](https://kandji.io)** | Apple-focused endpoint security and MDM platform combining automated compliance remediation, zero-touch onboarding, and real-time behavioral Endpoint Detection and Response. | **~$2.40+ / device / month** (EDR add-on, 25-device min); **$30–$80+ / device / year** (combined suite, billed annually) | **14–21 day free trial** (available upon request through sales/demo) | **~$850 Million** valuation (~$60M–$66M est. revenue) |
 | **[Bitdefender GravityZone](https://bitdefender.com)** | Unified endpoint security, risk analytics, and XDR platform offering multi-layered anti-malware, hypervisor-level introspection, and automated patch management. | **$32.50 / device / year** (Small Business Security, 10-device list); **$38.50 / device / year** (Business Security) | **30-day free trial** (fully functional cloud console deployment) | **~$600M–$1B** est. valuation (~$330M–$500M est. revenue) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub stars (descending). Click any star badge to view its stargazers.*
 
-
-
-- **[Wazuh (`wazuh/wazuh`)](https://github.com)**  
-
-  Flagship open-source XDR and SIEM platform providing unified endpoint threat detection, file integrity monitoring (FIM), vulnerability detection, rootkit scanning, and automated active response.
-
-
-
-- **[Velociraptor (`Velocidex/velociraptor`)](https://github.com)**  
-
-  Advanced open-source Digital Forensics and Incident Response (DFIR) and EDR platform using the Velociraptor Query Language (VQL) to hunt threats, collect artifacts, and quarantine hosts at scale.
-
-
-
-- **[osquery (`osquery/osquery`)](https://github.com)**  
-
+- **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   Industry-standard open-source operating system instrumentation framework originally created at Facebook that exposes macOS, Linux, and Windows state as high-performance relational SQL tables.
 
+- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+  Flagship open-source XDR and SIEM platform providing unified endpoint threat detection, file integrity monitoring (FIM), vulnerability detection, rootkit scanning, and automated active response.
 
+- **[Sigma (`SigmaHQ/sigma`)](https://github.com/SigmaHQ/sigma)** [![GitHub stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
+  Generic and open signature format for SIEMs and EDRs that allows blue teams and threat hunters to describe relevant log events and endpoint detections in a vendor-agnostic YAML format.
 
-- **[Fleet (`fleetdm/fleet`)](https://github.com)**  
-
-  Leading open-source device management (MDM) and `osquery` fleet orchestration platform—serving as a direct self-hostable alternative to Kolide and Jamf for continuous endpoint posture checks.
-
-
-
-- **[Falco (`falcosecurity/falco`)](https://github.com)**  
-
+- **[Falco (`falcosecurity/falco`)](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   CNCF graduated cloud-native runtime security and threat detection engine using eBPF and kernel probes to alert on anomalous process executions, privilege escalation, and container escapes.
 
-
-
-- **[Tetragon (Cilium)](https://github.com)**  
-
-  CNCF open-source eBPF-based Security Observability and Runtime Enforcement engine capable of detecting and synchronously blocking malicious syscalls, file writes, and network sockets in the Linux kernel.
-
-
-
-- **[Tracee (Aqua Security)](https://github.com)**  
-
-  Open-source runtime security and forensics tool powered by Linux eBPF that traces system calls and behavioral signatures to detect fileless malware and suspicious host activity.
-
-
-
-- **[ClamAV (Cisco Talos)](https://github.com)**  
-
+- **[ClamAV (`Cisco-Talos/clamav`)](https://github.com/Cisco-Talos/clamav)** [![GitHub stars](https://img.shields.io/github/stars/Cisco-Talos/clamav?style=social&color=white)](https://github.com/Cisco-Talos/clamav/stargazers)  
   Ubiquitous open-source antivirus and anti-malware engine for detecting trojans, viruses, malware, and malicious payloads across Linux, Windows, macOS, and mail/file gateways.
 
+- **[Fleet (`fleetdm/fleet`)](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+  Leading open-source device management (MDM) and `osquery` fleet orchestration platform—serving as a direct self-hostable alternative to Kolide and Jamf for continuous endpoint posture checks.
 
+- **[Tetragon (`cilium/tetragon`)](https://github.com/cilium/tetragon)** [![GitHub stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
+  CNCF open-source eBPF-based Security Observability and Runtime Enforcement engine capable of detecting and synchronously blocking malicious syscalls, file writes, and network sockets in the Linux kernel.
 
-- **[YARA & YARA-X (`VirusTotal/yara-x`)](https://github.com)**  
+- **[Tracee (`aquasecurity/tracee`)](https://github.com/aquasecurity/tracee)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/tracee?style=social&color=white)](https://github.com/aquasecurity/tracee/stargazers)  
+  Open-source runtime security and forensics tool powered by Linux eBPF that traces system calls and behavioral signatures to detect fileless malware and suspicious host activity.
 
-  Industry-standard open-source pattern-matching Swiss Army knife written in Rust for malware researchers and blue teams to classify and scan endpoint files and memory for threat signatures.
+- **[Velociraptor (`Velocidex/velociraptor`)](https://github.com/Velocidex/velociraptor)** [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
+  Advanced open-source Digital Forensics and Incident Response (DFIR) and EDR platform using the Velociraptor Query Language (VQL) to hunt threats, collect artifacts, and quarantine hosts at scale.
 
+- **[Chainsaw (`WithSecureLabs/chainsaw`)](https://github.com/WithSecureLabs/chainsaw)** [![GitHub stars](https://img.shields.io/github/stars/WithSecureLabs/chainsaw?style=social&color=white)](https://github.com/WithSecureLabs/chainsaw/stargazers)  
+  Rapidly search and hunt through Windows Forensic Artefacts (EVTX, MFT, Registry) using built-in detection logic and Sigma rules for fast endpoint incident response.
 
+- **[Hayabusa (`Yamato-Security/hayabusa`)](https://github.com/Yamato-Security/hayabusa)** [![GitHub stars](https://img.shields.io/github/stars/Yamato-Security/hayabusa?style=social&color=white)](https://github.com/Yamato-Security/hayabusa/stargazers)  
+  Sigma-based threat hunting and fast forensics timeline generator for Windows event logs, built in Rust for high-speed endpoint triage.
 
-- **[Santa (North Pole Security / Google)](https://github.com)**  
+- **[YARA-X (`VirusTotal/yara-x`)](https://github.com/VirusTotal/yara-x)** [![GitHub stars](https://img.shields.io/github/stars/VirusTotal/yara-x?style=social&color=white)](https://github.com/VirusTotal/yara-x/stargazers)  
+  Next-generation Rust rewrite of YARA—the pattern-matching Swiss knife for malware researchers and endpoint scanners to identify and classify malware families.
 
-  Enterprise-grade open-source binary authorization and application allowlisting/blocklisting system for macOS monitoring every process execution and blocking untrusted binaries in the kernel.
+---
 
+## ⭐ Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Endpoint-Security-Protection&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Endpoint-Security-Protection&type=date&legend=top-left)
 
-- **[Sysmon for Linux (`Sysinternals/SysmonForLinux`)](https://github.com)**  
+---
 
-  Official open-source Microsoft Sysinternals eBPF utility logging detailed process creations, network connections, and file modifications to syslog for SIEM/EDR ingestion.
+## 🤝 How to Contribute
 
+Contributions are welcome! Please open a Pull Request to add or update entries. Keep descriptions factual, include official links, and follow the existing formatting.
 
+## ⚠️ Disclaimer
 
-- **[OSSEC](https://github.com)**  
-
-  Battle-tested, multi-platform open-source Host-based Intrusion Detection System (HIDS) performing log analysis, integrity checking, Windows registry monitoring, and active response.
-
-
-
-- **[Auditbeat & Elastic Agent (`elastic/beats`)](https://github.com)**  
-
-  Open-source lightweight endpoint telemetry shipper auditing Linux kernel auditd events, file integrity changes, and system metrics into Elasticsearch or OpenSearch.
-
-
-
-- **[Choria / SaltStack / Ansible (with OpenSCAP)](https://github.com)**  
-
-  Open-source NIST-certified security compliance and vulnerability auditing toolkit evaluating endpoints against CIS Benchmarks, DISA STIGs, and CVE feeds.
-
-
-
-- **[Trivy (`aquasecurity/trivy`)](https://github.com)**  
-
-  Fast, comprehensive open-source vulnerability, misconfiguration, and secret scanner capable of auditing host filesystems, OS packages, containers, and VM images.
-
-
-
-- **[LimaCharlie / GRR Rapid Response (`google/grr`)](https://github.com)**  
-
-  Open-source incident response framework developed by Google focused on remote live forensics, memory analysis, and scalable endpoint artifact collection.
-
-
-
-- **[OpenEDR (`ComodoSecurity/openedr`)](https://github.com)**  
-
-  Open-source Endpoint Detection and Response agent capturing comprehensive endpoint telemetry, MITRE ATT&CK behavioral events, and process trees.
-
-
-
-- **[Lynis (CISOfy)](https://github.com)**  
-
-  Battle-tested, zero-dependency open-source security auditing and hardening tool for Linux, macOS, and Unix endpoints performing deep local configuration scans.
-
-
-
-- **[Loki & Fenrir (`Neo23x0/Loki`)](https://github.com)**  
-
-  Simple, effective open-source Indicator of Compromise (IoC) and YARA scanner for incident responders hunting known threat actor artifacts across endpoints.
-
-
-
-- **[TheHive & Shuffle (SOAR Response)](https://github.com)**  
-
-  Open-source Security Orchestration, Automation, and Response (SOAR) and incident case-management platforms integrating with Wazuh and Velociraptor to automate host containment.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[KubeArmor (AccuKnox / CNCF)](https://github.com)** — CNCF open-source cloud-native runtime security enforcement system restricting process, file, and network behavior at the system level using eBPF and LSMs.
+This list is for informational and educational purposes only. Pricing, valuations, and star counts are snapshots and may change over time. Always verify licensing and terms directly with each vendor or project.
