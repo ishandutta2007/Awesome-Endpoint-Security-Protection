@@ -29,6 +29,7 @@ This repository tracks notable **SaaS/commercial platforms** and **open-source G
 - [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
 - [⭐ Star History](#-star-history)
 - [🤝 How to Contribute](#-how-to-contribute)
+- [💖 Support](#-support)
 - [⚠️ Disclaimer](#️-disclaimer)
 
 ---
@@ -107,6 +108,12 @@ The global **Endpoint Security & Protection** market is estimated at **$17.7 bil
 ## 🤝 How to Contribute
 
 Contributions are welcome! Please open a Pull Request to add or update entries. Keep descriptions factual, include official links, and follow the existing formatting.
+
+## 💖 Support
+
+Thank you for exploring **Awesome Endpoint Security & Protection**! If you find this list helpful for your SecOps, blue-team, or research work, please consider giving the repository a **⭐ Star**, **🍴 Forking** it, or **📢 Sharing** it with your community.
+
+If you'd like to support ongoing maintenance and curation, you can also [☕ Buy Me a Coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007).
 
 ## ⚠️ Disclaimer
 
