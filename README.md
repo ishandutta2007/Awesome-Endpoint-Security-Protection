@@ -43,65 +43,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel Endpoint Protection](https://deel.com)**  
-
-  Global IT and device security platform automating endpoint antivirus/EDR deployment, disk encryption enforcement, OS patching, and remote lock/wipe across distributed global teams.
-
-
-
-- **[CrowdStrike Falcon](https://crowdstrike.com)**  
-
-  Cloud-native Endpoint Detection and Response (EDR) and XDR platform powered by a single lightweight agent, behavioral AI, threat intelligence, and managed threat hunting.
-
-
-
-- **[SentinelOne Singularity](https://sentinelone.com)**  
-
-  Autonomous AI-driven EPP and EDR platform providing real-time behavioral threat prevention, automated ransomware rollback, and deep endpoint visibility across Windows, macOS, and Linux.
-
-
-
-- **[Jamf Protect](https://jamf.com)**  
-
-  Purpose-built macOS and mobile endpoint security and threat prevention solution mapping Apple telemetry directly to MITRE ATT&CK and enforcing CIS benchmarks.
-
-
-
-- **[Kandji EDR & Device Harmony](https://kandji.io)**  
-
-  Apple-focused endpoint security and MDM platform combining automated compliance remediation, zero-touch onboarding, and real-time behavioral Endpoint Detection and Response.
-
-
-
-- **[Huntress](https://huntress.com)**  
-
-  Managed EDR, Identity Threat Detection (ITDR), and Security Awareness platform backed by a 24/7 SOC team hunting persistent footholds and ransomware across SMB and mid-market fleets.
-
-
-
-- **[Sophos Intercept X](https://sophos.com)**  
-
-  Next-gen endpoint protection suite combining deep learning malware detection, anti-ransomware CryptoGuard, exploit prevention, and Managed Detection and Response (MDR).
-
-
-
-- **[Bitdefender GravityZone](https://bitdefender.com)**  
-
-  Unified endpoint security, risk analytics, and XDR platform offering multi-layered anti-malware, hypervisor-level introspection, and automated patch management.
-
-
-
-- **[Microsoft Defender for Endpoint](https://microsoft.com)**  
-
-  Enterprise endpoint security platform natively integrated into Windows and cross-platform fleets delivering attack surface reduction, vulnerability management, and automated investigation.
-
-
-
-- **[Kolide (by 1Password)](https://kolide.com)**  
-
-  Zero-trust device posture and honest-security platform built on `osquery` that verifies endpoint compliance (disk encryption, OS updates, firewall) before granting SSO access.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Defender for Endpoint](https://microsoft.com)** | Enterprise endpoint security platform natively integrated into Windows and cross-platform fleets delivering attack surface reduction, vulnerability management, and automated investigation. | **$3.00 / user / month** (Plan 1 / Defender for Business); **$5.20 / user / month** (Plan 2 with full EDR) | **30–90 day free trial** via Microsoft 365 admin center or enterprise pilot programs | **~$3.41 Trillion** market cap ($331.8B FY26 revenue) |
+| **[CrowdStrike Falcon](https://crowdstrike.com)** | Cloud-native Endpoint Detection and Response (EDR) and XDR platform powered by a single lightweight agent, behavioral AI, threat intelligence, and managed threat hunting. | **$59.99 / device / year** ($7.99/mo, Falcon Go, max 100 devices); **$184.99 / device / year** (Falcon Enterprise with full EDR) | **15-day free trial** (no credit card required; core prevention by default, EDR modules available on request) | **~$240B–$260B** market cap (~$4.81B annual revenue) |
+| **[Deel Endpoint Protection](https://deel.com)** | Global IT and device security platform automating endpoint antivirus/EDR deployment, disk encryption enforcement, OS patching, and remote lock/wipe across distributed global teams. | **$5 / employee / month** (Deel HR Core); **$29 / employee / month** (Global Payroll) | **Limited free tier** for basic HR features for small teams/startups; **no self-service free trial** for paid modules (live demos available) | **~$12 Billion** valuation ($500M+ ARR) |
+| **[SentinelOne Singularity](https://sentinelone.com)** | Autonomous AI-driven EPP and EDR platform providing real-time behavioral threat prevention, automated ransomware rollback, and deep endpoint visibility across Windows, macOS, and Linux. | **$69.99 / endpoint / year** (Singularity Core); **$179.99 / endpoint / year** (Singularity Complete with full EDR) | **30-day free trial** (up to 60 days via select MSP partners) | **~$11.8 Billion** market cap (~$1.0B annual revenue) |
+| **[Kolide (by 1Password)](https://kolide.com)** | Zero-trust device posture and honest-security platform built on `osquery` that verifies endpoint compliance (disk encryption, OS updates, firewall) before granting SSO access. | **$8.99 / user / month** (1Password Business tier, billed annually) | **14-day free trial** (no credit card required) | **~$6.8 Billion** valuation (1Password, $250M+ ARR) |
+| **[Sophos Intercept X](https://sophos.com)** | Next-gen endpoint protection suite combining deep learning malware detection, anti-ransomware CryptoGuard, exploit prevention, and Managed Detection and Response (MDR). | **~$50–$70 / user / year** (Sophos Endpoint / Intercept X Advanced); **$108+ / user / year** (Sophos XDR) | **30-day free trial** (fully functional via Sophos Central or partners) | **~$3.9 Billion** valuation (Thoma Bravo buyout EV; $1.2B+ revenue) |
+| **[Jamf Protect](https://jamf.com)** | Purpose-built macOS and mobile endpoint security and threat prevention solution mapping Apple telemetry directly to MITRE ATT&CK and enforcing CIS benchmarks. | **$3–$8 / device / month** (standalone, typically ~$5–$6/device/mo); **$12.50 / device / month** (Jamf for Mac bundle, 25-device min) | **14-day free trial** (available upon request/demo) | **~$1.75 Billion** market cap (~$627M–$690M annual revenue) |
+| **[Huntress](https://huntress.com)** | Managed EDR, Identity Threat Detection (ITDR), and Security Awareness platform backed by a 24/7 SOC team hunting persistent footholds and ransomware across SMB and mid-market fleets. | **Quote-based via MSP/resellers** (standalone distributor options typically enforce a **50-endpoint minimum**) | **14-day free trial** (fully featured across Windows, macOS, and Linux; no credit card required) | **~$1.5B–$1.6B** valuation (~$100M–$212M est. ARR) |
+| **[Kandji EDR & Device Harmony](https://kandji.io)** | Apple-focused endpoint security and MDM platform combining automated compliance remediation, zero-touch onboarding, and real-time behavioral Endpoint Detection and Response. | **~$2.40+ / device / month** (EDR add-on, 25-device min); **$30–$80+ / device / year** (combined suite, billed annually) | **14–21 day free trial** (available upon request through sales/demo) | **~$850 Million** valuation (~$60M–$66M est. revenue) |
+| **[Bitdefender GravityZone](https://bitdefender.com)** | Unified endpoint security, risk analytics, and XDR platform offering multi-layered anti-malware, hypervisor-level introspection, and automated patch management. | **$32.50 / device / year** (Small Business Security, 10-device list); **$38.50 / device / year** (Business Security) | **30-day free trial** (fully functional cloud console deployment) | **~$600M–$1B** est. valuation (~$330M–$500M est. revenue) |
 
 
 
