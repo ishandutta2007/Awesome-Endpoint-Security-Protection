@@ -59,42 +59,42 @@ The global **Endpoint Security & Protection** market is estimated at **$17.7 bil
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Click any star badge to view its stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view its stargazers.*
 
-- **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery (`osquery/osquery`)](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   Industry-standard open-source operating system instrumentation framework originally created at Facebook that exposes macOS, Linux, and Windows state as high-performance relational SQL tables.
 
-- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Flagship open-source XDR and SIEM platform providing unified endpoint threat detection, file integrity monitoring (FIM), vulnerability detection, rootkit scanning, and automated active response.
 
-- **[Sigma (`SigmaHQ/sigma`)](https://github.com/SigmaHQ/sigma)** [![GitHub stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
+- **[Sigma (`SigmaHQ/sigma`)](https://github.com/SigmaHQ/sigma)** [![GitHub_Stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
   Generic and open signature format for SIEMs and EDRs that allows blue teams and threat hunters to describe relevant log events and endpoint detections in a vendor-agnostic YAML format.
 
-- **[Falco (`falcosecurity/falco`)](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+- **[Falco (`falcosecurity/falco`)](https://github.com/falcosecurity/falco)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   CNCF graduated cloud-native runtime security and threat detection engine using eBPF and kernel probes to alert on anomalous process executions, privilege escalation, and container escapes.
 
-- **[ClamAV (`Cisco-Talos/clamav`)](https://github.com/Cisco-Talos/clamav)** [![GitHub stars](https://img.shields.io/github/stars/Cisco-Talos/clamav?style=social&color=white)](https://github.com/Cisco-Talos/clamav/stargazers)  
+- **[ClamAV (`Cisco-Talos/clamav`)](https://github.com/Cisco-Talos/clamav)** [![GitHub_Stars](https://img.shields.io/github/stars/Cisco-Talos/clamav?style=social&color=white)](https://github.com/Cisco-Talos/clamav/stargazers)  
   Ubiquitous open-source antivirus and anti-malware engine for detecting trojans, viruses, malware, and malicious payloads across Linux, Windows, macOS, and mail/file gateways.
 
-- **[Fleet (`fleetdm/fleet`)](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+- **[Fleet (`fleetdm/fleet`)](https://github.com/fleetdm/fleet)** [![GitHub_Stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
   Leading open-source device management (MDM) and `osquery` fleet orchestration platform—serving as a direct self-hostable alternative to Kolide and Jamf for continuous endpoint posture checks.
 
-- **[Tetragon (`cilium/tetragon`)](https://github.com/cilium/tetragon)** [![GitHub stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
+- **[Tetragon (`cilium/tetragon`)](https://github.com/cilium/tetragon)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
   CNCF open-source eBPF-based Security Observability and Runtime Enforcement engine capable of detecting and synchronously blocking malicious syscalls, file writes, and network sockets in the Linux kernel.
 
-- **[Tracee (`aquasecurity/tracee`)](https://github.com/aquasecurity/tracee)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/tracee?style=social&color=white)](https://github.com/aquasecurity/tracee/stargazers)  
+- **[Tracee (`aquasecurity/tracee`)](https://github.com/aquasecurity/tracee)** [![GitHub_Stars](https://img.shields.io/github/stars/aquasecurity/tracee?style=social&color=white)](https://github.com/aquasecurity/tracee/stargazers)  
   Open-source runtime security and forensics tool powered by Linux eBPF that traces system calls and behavioral signatures to detect fileless malware and suspicious host activity.
 
-- **[Velociraptor (`Velocidex/velociraptor`)](https://github.com/Velocidex/velociraptor)** [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
+- **[Velociraptor (`Velocidex/velociraptor`)](https://github.com/Velocidex/velociraptor)** [![GitHub_Stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
   Advanced open-source Digital Forensics and Incident Response (DFIR) and EDR platform using the Velociraptor Query Language (VQL) to hunt threats, collect artifacts, and quarantine hosts at scale.
 
-- **[Chainsaw (`WithSecureLabs/chainsaw`)](https://github.com/WithSecureLabs/chainsaw)** [![GitHub stars](https://img.shields.io/github/stars/WithSecureLabs/chainsaw?style=social&color=white)](https://github.com/WithSecureLabs/chainsaw/stargazers)  
+- **[Chainsaw (`WithSecureLabs/chainsaw`)](https://github.com/WithSecureLabs/chainsaw)** [![GitHub_Stars](https://img.shields.io/github/stars/WithSecureLabs/chainsaw?style=social&color=white)](https://github.com/WithSecureLabs/chainsaw/stargazers)  
   Rapidly search and hunt through Windows Forensic Artefacts (EVTX, MFT, Registry) using built-in detection logic and Sigma rules for fast endpoint incident response.
 
-- **[Hayabusa (`Yamato-Security/hayabusa`)](https://github.com/Yamato-Security/hayabusa)** [![GitHub stars](https://img.shields.io/github/stars/Yamato-Security/hayabusa?style=social&color=white)](https://github.com/Yamato-Security/hayabusa/stargazers)  
+- **[Hayabusa (`Yamato-Security/hayabusa`)](https://github.com/Yamato-Security/hayabusa)** [![GitHub_Stars](https://img.shields.io/github/stars/Yamato-Security/hayabusa?style=social&color=white)](https://github.com/Yamato-Security/hayabusa/stargazers)  
   Sigma-based threat hunting and fast forensics timeline generator for Windows event logs, built in Rust for high-speed endpoint triage.
 
-- **[YARA-X (`VirusTotal/yara-x`)](https://github.com/VirusTotal/yara-x)** [![GitHub stars](https://img.shields.io/github/stars/VirusTotal/yara-x?style=social&color=white)](https://github.com/VirusTotal/yara-x/stargazers)  
+- **[YARA-X (`VirusTotal/yara-x`)](https://github.com/VirusTotal/yara-x)** [![GitHub_Stars](https://img.shields.io/github/stars/VirusTotal/yara-x?style=social&color=white)](https://github.com/VirusTotal/yara-x/stargazers)  
   Next-generation Rust rewrite of YARA—the pattern-matching Swiss knife for malware researchers and endpoint scanners to identify and classify malware families.
 
 ---
@@ -117,4 +117,13 @@ If you'd like to support ongoing maintenance and curation, you can also [☕ Buy
 
 ## ⚠️ Disclaimer
 
-This list is for informational and educational purposes only. Pricing, valuations, and star counts are snapshots and may change over time. Always verify licensing and terms directly with each vendor or project.
+This list is for informational and educational purposes only. Pricing, valuations, and Stars_Counts are snapshots and may change over time. Always verify licensing and terms directly with each vendor or project.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Endpoint-Security-Protection&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Endpoint-Security-Protection_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Endpoint-Security-Protection_growth.svg">
+  </picture>
+</a>
